@@ -1,0 +1,4 @@
+invoice_number,client_name,client_address,client_city,client_state,client_email,description,quantity,rate,amount,tax,total
+INV-001,Alan Rigg,123 Main St.,Sacramento,CA,alan.rigg@gmail.com,bicycle,1,100,100,7.5,108
+INV-002,Cathy Cass,123 Apple St.,Sacramento,CA,cathy.cass@gmail.com,surfboard,1,500,500,7.5,540
+INV-003,Steve Henry,123 Olive St.,Sacramento,CA,steve.henry@gmail.com,skateboard,1,50,50,7.5,54
